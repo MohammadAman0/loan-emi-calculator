@@ -18,3 +18,10 @@ button,
 input {
   font-family: inherit;
 }
+@media (max-width: 600px) {
+  body {
+    background-size: 100% 100%;
+    background-position: center;
+    background-attachment: scroll;
+  }
+}
